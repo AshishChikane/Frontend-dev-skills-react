@@ -1,0 +1,7 @@
+export const {{FEATURE}}Keys = {
+  all: ['{{FEATURE}}'] as const,
+  lists: () => [...{{FEATURE}}Keys.all, 'list'] as const,
+  list: (filters: Record<string, unknown>) => [...{{FEATURE}}Keys.lists(), filters] as const,
+  details: () => [...{{FEATURE}}Keys.all, 'detail'] as const,
+  detail: (id: string) => [...{{FEATURE}}Keys.details(), id] as const,
+}

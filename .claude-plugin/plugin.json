@@ -1,0 +1,42 @@
+{
+  "name": "react-frontend-dev",
+  "version": "1.0.0",
+  "description": "AI-native React frontend development skill. Scaffolds new projects, adds features to existing ones, generates components, audits codebases, and locks in design + coding standards. Works on greenfield and brownfield React projects without breaking existing flow.",
+  "author": "Ashish Chikane",
+  "license": "MIT",
+  "homepage": "https://github.com/AshishChikane/react-frontend-dev",
+  "keywords": [
+    "react",
+    "frontend",
+    "nextjs",
+    "vite",
+    "typescript",
+    "tailwind",
+    "shadcn",
+    "scaffolding",
+    "audit",
+    "standards"
+  ],
+  "skills": [
+    {
+      "name": "react-init",
+      "path": "skills/react-init"
+    },
+    {
+      "name": "react-feature",
+      "path": "skills/react-feature"
+    },
+    {
+      "name": "react-component",
+      "path": "skills/react-component"
+    },
+    {
+      "name": "react-audit",
+      "path": "skills/react-audit"
+    },
+    {
+      "name": "react-standards",
+      "path": "skills/react-standards"
+    }
+  ]
+}

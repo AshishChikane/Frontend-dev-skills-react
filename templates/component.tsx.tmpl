@@ -1,0 +1,14 @@
+import { cn } from '@/lib/utils'
+
+type {{COMPONENT_NAME}}Props = {
+  className?: string
+  children?: React.ReactNode
+}
+
+export function {{COMPONENT_NAME}}({ className, children }: {{COMPONENT_NAME}}Props) {
+  return (
+    <div className={cn('{{BASE_CLASSES}}', className)}>
+      {children}
+    </div>
+  )
+}

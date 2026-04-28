@@ -1,0 +1,14 @@
+import { useEffect, useState } from 'react'
+
+export function {{HOOK_NAME}}({{PARAMS}}): {{RETURN_TYPE}} {
+  const [state, setState] = useState({{INITIAL}})
+
+  useEffect(() => {
+    // {{EFFECT_DESCRIPTION}}
+    return () => {
+      // cleanup
+    }
+  }, [{{DEPS}}])
+
+  return state
+}
